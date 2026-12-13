@@ -985,7 +985,7 @@
     {
       "id": "social-110",
       "name": "Social Bar Section 110",
-      "enabled": true,
+      "enabled": false,
       "code": "<script data-cfasync=\"false\" src=\"https://bauval.org/14/09a105215979a18633e9175e5f0190a2\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/f88cafd40bd91b4cb693750e95096e88\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/625d19f8acffeb36dccdb1e7b5846667\"></script>",
       "placement": "between",
       "between": "110",
@@ -994,7 +994,7 @@
     {
       "id": "social-111",
       "name": "Social Bar Section 111",
-      "enabled": true,
+      "enabled": false,
       "code": "<script data-cfasync=\"false\" src=\"https://bauval.org/14/03f8dfd5904c331e3c007f22f976f62d\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/da6cea30e6f65dfe9280197f00777dae\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/05a0fba522b7537514e4b78e4cb36730\"></script>",
       "placement": "between",
       "between": "111",
@@ -1003,7 +1003,7 @@
     {
       "id": "ad-112",
       "name": "New Ad Section 112 — UEUEE Zone 12471906",
-      "enabled": true,
+      "enabled": false,
       "code": "<script>(function(s){s.dataset.zone='12471906',s.src='https://ueuee.com/tag.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script>",
       "placement": "between",
       "afterImage": "2",
@@ -1012,7 +1012,7 @@
     {
       "id": "ad-113",
       "name": "New Ad Section 113 — UEUEE Zone 12471906",
-      "enabled": true,
+      "enabled": false,
       "code": "<script>(function(s){s.dataset.zone='12471906',s.src='https://ueuee.com/tag.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script>",
       "placement": "between",
       "afterImage": "4",
@@ -1021,7 +1021,7 @@
     {
       "id": "ad-114",
       "name": "New Ad Section 114 — UEUEE Zone 12471906",
-      "enabled": true,
+      "enabled": false,
       "code": "<script>(function(s){s.dataset.zone='12471906',s.src='https://ueuee.com/tag.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script>",
       "placement": "between",
       "afterImage": "6",
