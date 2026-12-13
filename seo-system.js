@@ -46,9 +46,9 @@
       const number=c.number!=null?String(c.number):'';
       const special={
         'one-piece-raw-1202-eng':{
-          title:'One Piece Raw Chapter 1202 | ENG | JPMangaatlas',
-          headline:'One Piece Raw Chapter 1202 | ENG',
-          desc:'Read One Piece raw Chapter 1202 in English on JPMangaatlas.',
+          title:'ワンピース raw 第1202話 | 英語版 (ENG) | JPMangaatlas',
+          headline:'ワンピース raw 第1202話 英語版 (ENG)',
+          desc:'ワンピース raw 第1202話の英語版（ENG）を掲載。日本からアクセスしやすいJPMangaatlasで最新話をチェック。',
           date:'2026-12-13',
           image:'https://raw.githubusercontent.com/MangarawsJap/MangarawsJap.github.io/main/chapter-images/one-piece/chapter-one-piece-raw-1202-eng/.upload-1797183198796/0001-_877_2026_6_1_30_.jpg'
         },
