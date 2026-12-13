@@ -4,8 +4,8 @@
     {
       "id": "ad-1",
       "name": "Ad Section 1",
-      "enabled": false,
-      "code": "<script async fetchpriority=\"high\" data-cfasync=\"false\" src=\"https://bauval.org/21/cb0b28e5ee87193cad14393c831147ce\"></script>\n<div id=\"container-cb0b28e5ee87193cad14393c831147ce\"></div>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/950dedc7b28683f1558c51ccdc42fb0c\"></script>",
+      "enabled": true,
+      "code": "<script data-cfasync=\"false\" src=\"https://bauval.org/14/c25060dabfad94176916451644dc408a\"></script>\n",
       "placement": "start",
       "between": "2",
       "afterImage": "16"
@@ -13,8 +13,8 @@
     {
       "id": "ad-2",
       "name": "Ad Section 2",
-      "enabled": false,
-      "code": "<script data-cfasync=\"false\" src=\"https://bauval.org/14/950dedc7b28683f1558c51ccdc42fb0c\"></script>\n<script async fetchpriority=\"high\" data-cfasync=\"false\" src=\"https://bauval.org/21/1bc3b836bdba36b238f80334780db849\"></script>\n<div id=\"container-1bc3b836bdba36b238f80334780db849\"></div>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/3de6d3f9f17e2219fc8b0ee7b0058e79\"></script>",
+      "enabled": true,
+      "code": "<script async fetchpriority=\"high\" data-cfasync=\"false\" src=\"https://bauval.org/21/c23260cbd67a6f03c05b773df0cdaec5\"></script>\n<div id=\"container-c23260cbd67a6f03c05b773df0cdaec5\"></div>",
       "placement": "between",
       "between": "2",
       "afterImage": "2"
