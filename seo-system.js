@@ -45,6 +45,34 @@
       const series=String(c.mangaTitle||c.manga||c.series||c.mangaId||'Manga').trim();
       const number=c.number!=null?String(c.number):'';
       const special={
+        'Kagurabacjp-raw-143':{
+          title:'Kagurabachi Raw Chapter 143 | JAP | JPMangaatlas',
+          headline:'Kagurabachi Raw Chapter 143 | JAP',
+          desc:'Read Kagurabachi raw Chapter 143 in Japanese on JPMangaatlas.',
+          date:'2026-12-13',
+          image:'https://raw.githubusercontent.com/MangarawsJap/MangarawsJap.github.io/main/chapter-images/Kagurabacjp/chapter-Kagurabacjp-raw-143/.upload-1797148929665/0001-_877_2026_6_1_34_.jpg'
+        },
+        'blue-lock-raw-372':{
+          title:'Blue Lock Raw Chapter 372 | JAP | JPMangaatlas',
+          headline:'Blue Lock Raw Chapter 372 | JAP',
+          desc:'Read Blue Lock raw Chapter 372 in Japanese on JPMangaatlas.',
+          date:'2026-12-13',
+          image:'https://raw.githubusercontent.com/MangarawsJap/MangarawsJap.github.io/main/chapter-images/blue-lock/chapter-blue-lock-raw-372/.upload-1797148266705/0001-_877_2026_6_1_33_.jpg'
+        },
+        'kingdom-raw-eng-898':{
+          title:'Kingdom Raw Chapter 898 | ENG | JPMangaatlas',
+          headline:'Kingdom Raw Chapter 898 | ENG',
+          desc:'Read Kingdom raw Chapter 898 in English on JPMangaatlas.',
+          date:'2026-12-13',
+          image:'https://raw.githubusercontent.com/MangarawsJap/MangarawsJap.github.io/main/chapter-images/kingdom/chapter-kingdom-raw-eng-898/.upload-1797149558831/0001-_877_2026_6_1_32_.jpg'
+        },
+        'kingdom-raw-898':{
+          title:'Kingdom Raw Chapter 898 | JAP | JPMangaatlas',
+          headline:'Kingdom Raw Chapter 898 | JAP',
+          desc:'Read Kingdom raw Chapter 898 in Japanese on JPMangaatlas.',
+          date:'2026-12-13',
+          image:'https://raw.githubusercontent.com/MangarawsJap/MangarawsJap.github.io/main/chapter-images/kingdom/chapter-kingdom-raw-898/.upload-1797149256412/0001-_877_2026_6_1_32_.jpg'
+        },
         'blue-lock-raw-371':{
           title:'Blue Lock Raw Chapter 371 | JAP | JPMangaatlas',
           headline:'Blue Lock Raw Chapter 371 | JAP',
