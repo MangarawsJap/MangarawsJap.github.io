@@ -45,6 +45,13 @@
       const series=String(c.mangaTitle||c.manga||c.series||c.mangaId||'Manga').trim();
       const number=c.number!=null?String(c.number):'';
       const special={
+        'ultimate-exorcist-kiyoshi-raw-120':{
+          title:'Ultimate Exorist Kiyoshi Raw Chapter 120 | JAP | JPMangaatlas',
+          headline:'Ultimate Exorist Kiyoshi Raw Chapter 120 | JAP',
+          desc:'Read Ultimate Exorist Kiyoshi raw Chapter 120 in Japanese on JPMangaatlas.',
+          date:'2026-12-13',
+          image:'https://raw.githubusercontent.com/MangarawsJap/MangarawsJap.github.io/main/chapter-images/ultimate-exorcist-kiyoshi/chapter-ultimate-exorcist-kiyoshi-raw-120/.upload-1797151051470/0001-_877_2026_6_1_38_.jpg'
+        },
         'Kagurabacjp-raw-143':{
           title:'Kagurabachi Raw Chapter 143 | JAP | JPMangaatlas',
           headline:'Kagurabachi Raw Chapter 143 | JAP',
