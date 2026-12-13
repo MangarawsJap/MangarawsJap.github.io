@@ -60,6 +60,17 @@
       "cover": "https://raw.githubusercontent.com/mangraweng/MangaAtlasJp.github.io/main/manga-covers/kagurabacjp/1791471176372-______raw___Kagurabachi_raw__.jpg",
       "created_at": "2026-10-08T14:52:01.579Z",
       "updated_at": "2026-10-08T14:52:56.362Z"
+    },
+    {
+      "id": "ultimate-exorcist-kiyoshi",
+      "title": "Ultimate Exorist Kiyoshi",
+      "native_title": "悪祓士のキヨシくん",
+      "country": "JP",
+      "language": "ja",
+      "cover": "",
+      "slug": "ultimate-exorcist-kiyoshi",
+      "created_at": "2026-12-13T08:17:36.972Z",
+      "updated_at": "2026-12-13T08:17:36.976Z"
     }
   ],
   "chapters": []
