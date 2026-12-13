@@ -1324,6 +1324,17 @@
       ],
       "createdAt": "2026-12-13T08:17:36.976Z",
       "updatedAt": "2026-12-13T08:39:37.719Z"
+    },
+    {
+      "id": "manual-1797183142011",
+      "mangaId": "one-piece",
+      "number": 1202,
+      "title": "ワンピース raw ( One Piece raw ) 第1202話 | ENG",
+      "slug": "one-piece-raw-1202-eng",
+      "country": "JP",
+      "pages": [],
+      "createdAt": "2026-12-13T17:32:19.360Z",
+      "updatedAt": "2026-12-13T17:32:19.360Z"
     }
   ]
 }
