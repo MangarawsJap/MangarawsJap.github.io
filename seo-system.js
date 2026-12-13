@@ -45,6 +45,13 @@
       const series=String(c.mangaTitle||c.manga||c.series||c.mangaId||'Manga').trim();
       const number=c.number!=null?String(c.number):'';
       const special={
+        'one-piece-raw-1202-eng':{
+          title:'One Piece Raw Chapter 1202 | ENG | JPMangaatlas',
+          headline:'One Piece Raw Chapter 1202 | ENG',
+          desc:'Read One Piece raw Chapter 1202 in English on JPMangaatlas.',
+          date:'2026-12-13',
+          image:'https://raw.githubusercontent.com/MangarawsJap/MangarawsJap.github.io/main/chapter-images/one-piece/chapter-one-piece-raw-1202-eng/.upload-1797183198796/0001-_877_2026_6_1_30_.jpg'
+        },
         'ultimate-exorcist-kiyoshi-raw-120':{
           title:'Ultimate Exorist Kiyoshi Raw Chapter 120 | JAP | JPMangaatlas',
           headline:'Ultimate Exorist Kiyoshi Raw Chapter 120 | JAP',
