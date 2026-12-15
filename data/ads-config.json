@@ -994,8 +994,8 @@
     {
       "id": "social-111",
       "name": "Social Bar Section 111",
-      "enabled": false,
-      "code": "<script data-cfasync=\"false\" src=\"https://bauval.org/14/03f8dfd5904c331e3c007f22f976f62d\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/da6cea30e6f65dfe9280197f00777dae\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/05a0fba522b7537514e4b78e4cb36730\"></script>",
+      "enabled": true,
+      "code": "<script src=\"https://5gvci.com/act/files/tag.min.js?z=12499886\" data-cfasync=\"false\" async></script>\n<script>(function(s){s.dataset.zone='12499897',s.src='https://ueuee.com/tag.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script>\n<script>(function(s){s.dataset.zone='12499897',s.src='https://ueuee.com/tag.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script>",
       "placement": "between",
       "between": "111",
       "afterImage": "111"
