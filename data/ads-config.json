@@ -5,7 +5,7 @@
       "id": "ad-1",
       "name": "Ad Section 1",
       "enabled": true,
-      "code": "<script data-cfasync=\"false\" src=\"https://bauval.org/14/c25060dabfad94176916451644dc408a\"></script>\n",
+      "code": "<script data-cfasync=\"false\" src=\"https://bauval.org/14/c25060dabfad94176916451644dc408a\"></script>",
       "placement": "start",
       "between": "2",
       "afterImage": "16"
@@ -14,7 +14,7 @@
       "id": "ad-2",
       "name": "Ad Section 2",
       "enabled": true,
-      "code": "<script data-cfasync=\"false\" src=\"https://bauval.org/14/07723243dc7215c6de33fc3e23d2a315\"></script>",
+      "code": "<script data-cfasync=\"false\" src=\"https://bauval.org/14/c25060dabfad94176916451644dc408a\"></script>",
       "placement": "between",
       "between": "2",
       "afterImage": "2"
