@@ -8,26 +8,26 @@
   var socialLoaded = Object.create(null);
   var cfgUrl = '/data/ads-config.json?v=' + Date.now();
 
-  function loadSocialScripts(scripts) {
+  function loadPageScripts(scripts) {
     Array.prototype.forEach.call(scripts, function (old) {
       var src = old.getAttribute('src');
-      if (!src || socialLoaded[src] === 'loading' || socialLoaded[src] === 'loaded') return;
-      // Mark as loading, not loaded: failed network requests must be retryable.
-      socialLoaded[src] = 'loading';
+      var key = src ? 'src:' + new URL(src, location.href).href : 'inline:' + (old.textContent || '').trim();
+      if (!key || key === 'inline:') return;
+      if (socialLoaded[key] === 'loading' || socialLoaded[key] === 'loaded') return;
+      socialLoaded[key] = 'loading';
       var script = document.createElement('script');
       Array.prototype.slice.call(old.attributes).forEach(function (a) {
         script.setAttribute(a.name, a.value);
       });
-      script.async = true;
-      script.onload = function () {
-        socialLoaded[src] = 'loaded';
-      };
+      if (!src) script.textContent = old.textContent || '';
+      script.onload = function () { socialLoaded[key] = 'loaded'; };
       script.onerror = function () {
-        delete socialLoaded[src];
-        console.warn('[Ads] Social Bar script failed; it will be retried:', src);
+        delete socialLoaded[key];
+        console.warn('[Ads] Page-level ad script failed; it will be retried:', src || '[inline script]');
         if (script.parentNode) script.parentNode.removeChild(script);
       };
-      (document.body || document.head).appendChild(script);
+      (document.head || document.documentElement).appendChild(script);
+      if (!src) socialLoaded[key] = 'loaded';
     });
   }
 
@@ -100,13 +100,14 @@
     var parser = new DOMParser();
     return sections.map(function (section) {
       var doc = parser.parseFromString(String(section.code || ''), 'text/html');
-      var scripts = Array.prototype.slice.call(doc.querySelectorAll('script[src]'));
+      var scripts = Array.prototype.slice.call(doc.querySelectorAll('script'));
+      var scriptOnly = scripts.length > 0 && Array.prototype.every.call(doc.body.childNodes, function (node) {
+        return node.nodeType === 3 ? !node.textContent.trim() : node.nodeType === 1 && node.tagName === 'SCRIPT';
+      });
       return {
         section: section,
         scripts: scripts,
-        socialOnly: scripts.length > 0 && scripts.every(function (s) {
-          return (s.getAttribute('src') || '').indexOf('/14/') !== -1;
-        })
+        scriptOnly: scriptOnly
       };
     });
   }
@@ -114,9 +115,9 @@
   function install(prepared) {
     prepared.forEach(function (item) {
       try {
-        if (item.socialOnly) {
-          loadSocialScripts(item.scripts);
-          return; // Social-bar scripts are global overlays, not inline banner slots.
+        if (item.scriptOnly) {
+          loadPageScripts(item.scripts);
+          return; // Script-only provider tags must run in the top-level page context.
         }
         placeBanner(item.section);
       } catch (e) {
