@@ -174,7 +174,8 @@
       return response.json();
     })
     .then(function (cfg) {
-      initPopunder(cfg && cfg.popunder);\n      var sections = Array.isArray(cfg && cfg.sections) ? cfg.sections.filter(function (s) {
+      initPopunder(cfg && cfg.popunder);
+      var sections = Array.isArray(cfg && cfg.sections) ? cfg.sections.filter(function (s) {
         return s && s.enabled && String(s.code || '').trim();
       }) : [];
       // Parse each configured section once; repeated DOM scans reuse this metadata.
