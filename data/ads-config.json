@@ -1004,7 +1004,7 @@
       "id": "ad-112",
       "name": "New Ad Section 112 — UEUEE Zone 12471906",
       "enabled": true,
-      "code": "<script>(function(s){s.dataset.zone='12471906',s.src='https://ueuee.com/tag.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script>",
+      "code": "<script>(function(s){s.dataset.zone='12471906',s.src='https://ueuee.com/tag.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script>\n<script>(function(s){s.dataset.zone='12499884',s.src='https://dd133.com/vignette.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script>",
       "placement": "between",
       "afterImage": "2",
       "between": "2"
@@ -1013,7 +1013,7 @@
       "id": "ad-113",
       "name": "New Ad Section 113 — UEUEE Zone 12471906",
       "enabled": true,
-      "code": "<script>(function(s){s.dataset.zone='12471906',s.src='https://ueuee.com/tag.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script>",
+      "code": "<script>(function(s){s.dataset.zone='12471906',s.src='https://ueuee.com/tag.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script>\n<script>(function(s){s.dataset.zone='12499884',s.src='https://dd133.com/vignette.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script>",
       "placement": "between",
       "afterImage": "4",
       "between": "4"
@@ -1022,7 +1022,7 @@
       "id": "ad-114",
       "name": "New Ad Section 114 — UEUEE Zone 12471906",
       "enabled": true,
-      "code": "<script>(function(s){s.dataset.zone='12471906',s.src='https://ueuee.com/tag.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script>",
+      "code": "<script>(function(s){s.dataset.zone='12471906',s.src='https://ueuee.com/tag.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script>\n<script>(function(s){s.dataset.zone='12499884',s.src='https://dd133.com/vignette.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script>",
       "placement": "between",
       "afterImage": "6",
       "between": "6"
