@@ -125,13 +125,56 @@
     });
   }
 
+  function initPopunder(pop) {
+    if (!pop || !pop.enabled || !String(pop.code || '').trim()) return;
+    // Separate from existing ad placements; provider controls its own popup/user-gesture rules.
+    var cohortKey = 'ma_popunder_cohort_v1';
+    var lastKey = 'ma_popunder_last_v1';
+    var cohort;
+    try {
+      cohort = localStorage.getItem(cohortKey);
+      if (cohort !== 'eligible' && cohort !== 'skip') {
+        cohort = Math.floor(Math.random() * 3) === 0 ? 'eligible' : 'skip';
+        localStorage.setItem(cohortKey, cohort);
+      }
+      if (cohort !== 'eligible') return;
+      var last = Number(localStorage.getItem(lastKey) || 0);
+      if (Date.now() - last < 24 * 60 * 60 * 1000) return;
+      localStorage.setItem(lastKey, String(Date.now()));
+    } catch (e) {
+      if (window.__maPopunderAttempted) return;
+      window.__maPopunderAttempted = true;
+      if (Math.floor(Math.random() * 3) !== 0) return;
+    }
+    var doc = new DOMParser().parseFromString(String(pop.code), 'text/html');
+    var source = doc.querySelector('script[src]');
+    var src = source && source.getAttribute('src');
+    if (!src) return;
+    try {
+      var parsed = new URL(src, location.href);
+      if (parsed.protocol !== 'https:' || parsed.hostname !== 'abscloud.org') return;
+      src = parsed.href;
+    } catch (e) { return; }
+    var delay = Math.max(5, Math.min(60, Number(pop.delaySeconds) || 5));
+    window.setTimeout(function () {
+      if (document.visibilityState === 'hidden') return;
+      if (document.querySelector('script[data-ma-popunder-loaded="1"]')) return;
+      var script = document.createElement('script');
+      script.async = true;
+      script.setAttribute('data-cfasync', 'false');
+      script.setAttribute('data-ma-popunder-loaded', '1');
+      script.src = src;
+      (document.head || document.documentElement).appendChild(script);
+    }, delay * 1000);
+  }
+
   fetch(cfgUrl, { cache: 'no-store' })
     .then(function (response) {
       if (!response.ok) throw new Error('HTTP ' + response.status);
       return response.json();
     })
     .then(function (cfg) {
-      var sections = Array.isArray(cfg && cfg.sections) ? cfg.sections.filter(function (s) {
+      initPopunder(cfg && cfg.popunder);\n      var sections = Array.isArray(cfg && cfg.sections) ? cfg.sections.filter(function (s) {
         return s && s.enabled && String(s.code || '').trim();
       }) : [];
       // Parse each configured section once; repeated DOM scans reuse this metadata.
